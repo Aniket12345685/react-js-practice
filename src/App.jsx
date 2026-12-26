@@ -1,13 +1,11 @@
 function App(){
-  const cartItem = 3
-  const getNotified = true
-  return(
+    return(
 <div>
-  <h1>CartItem:{cartItem}</h1>
-<h2>{getNotified && "you have 3 items in your cart."</h2>
-
+    <h1>My First React Project</h1>
+    <p>I am learning React Js.</p>
+    <button>Click me.</button>
 </div>
-  );
+    );
 }
 
-export default App ;
+export default App;
